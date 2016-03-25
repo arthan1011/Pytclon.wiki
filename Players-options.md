@@ -1,5 +1,5 @@
 ## User's players settings
-+ Create a new players
++ Create a new player
 + Switch current player
 + Change player name
 + Change player thumbnail
